@@ -14,7 +14,12 @@ export const StarknetProvider = new RpcProvider() // Sepolia
 // new Open Zeppelin account v0.17.0
 // Generate public and private key pair.
 const OZcontractAddress = '0x07e6062aa6bd572a9e046045d93e52c20b8267bbc9cd89c7156bc9b2853fa20f'
-const privateKey = '0x1c6aaf3f632d99997f145c708e4e83db3a02c87c4dea52e406990841933b361'
+const privateKey = process.env.STARKNET_ACCOUNT_PRIVATE_KEY
+
+if (!privateKey) {
+    throw new Error('Set STARKNET_ACCOUNT_PRIVATE_KEY in .env')
+}
+
 export const StarknetWallet = new Account(StarknetProvider, OZcontractAddress, privateKey)
 
 export const escrowFactoryAddress = '0x0613303200348786097f8409c67208d189c4326762e20d9354659bef4a77522b'

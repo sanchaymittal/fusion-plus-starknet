@@ -86,7 +86,7 @@ First, make sure you have a Starknet account configured:
 sncast account create --name deploy
 
 # Or add existing account  
-sncast account add --name deploy --address 0x7e6062aa6bd572a9e046045d93e52c20b8267bbc9cd89c7156bc9b2853fa20f --private-key 0x1c6aaf3f632d99997f145c708e4e83db3a02c87c4dea52e406990841933b361
+sncast account add --name deploy --address 0x7e6062aa6bd572a9e046045d93e52c20b8267bbc9cd89c7156bc9b2853fa20f --private-key <your-private-key>
 ```
 
 **Option 1: Two-step deployment (Recommended)**
