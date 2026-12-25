@@ -140,3 +140,5 @@ target
 snfoundry_trace/
 coverage/
 profile/
+
+.vscode/mcp.json
